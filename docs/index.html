@@ -25,11 +25,21 @@ table{border-collapse:collapse;width:100%;margin-top:1.1rem;text-align:left}th,t
 footer{border-top:1px solid var(--rule);padding:1.2rem 0 1.65rem;font-size:.88rem;color:var(--muted);background:var(--wash)}
 @media(max-width:620px){.wrap{width:calc(100% - 2rem)}dl{grid-template-columns:1fr 1fr}.people{grid-template-columns:1fr}th,td{padding:.56rem .45rem}thead th:last-child,td:last-child{width:5rem}section{padding-block:1.55rem}}
 @media print{.mast,footer,.skip{display:none}.wrap{width:100%}header.intro{background:#fff;padding:0 0 1rem}section{padding-block:1rem}h1{font-size:25pt}tr{break-inside:avoid}}
+.conference-banner{background:#182641;color:#fff}.banner-inner{position:relative;isolation:isolate;min-height:9.5rem;display:flex;align-items:center;padding-block:1.2rem;overflow:hidden}.banner-copy{position:relative;z-index:1;display:grid;gap:.12rem;max-width:65%}.banner-copy a{color:#fff;text-decoration:none;font-weight:760;font-size:clamp(1.45rem,4vw,2.2rem);line-height:1.18;letter-spacing:-.025em}.banner-copy a:hover{text-decoration:underline}.banner-copy span{font-size:.91rem;color:#e0e9f8;font-weight:620}.banner-copy small{color:#bdcde7;font-size:.86rem}.banner-art{position:absolute;right:0;bottom:0;height:100%;width:min(50%,370px)}.mast a.brand{font-size:.94rem}.workflow{margin:1.25rem 0 .15rem;padding:1rem;background:#f2f6fb;border:1px solid var(--rule);border-radius:.55rem}.workflow-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin:0;padding:0}.workflow-steps li{display:grid;align-content:start;gap:.25rem;padding:.7rem .8rem;background:white;border:1px solid var(--rule);border-top:3px solid #5579a7;border-radius:.35rem;font-size:.92rem}.step-label{display:block;font-size:.77rem;font-weight:760;text-transform:uppercase;letter-spacing:.05em;color:var(--blue)}.workflow strong{line-height:1.32}.workflow figcaption{padding:.72rem .12rem 0;color:var(--muted);font-size:.88rem}.affiliation-band{border-top:1px solid var(--rule);padding:1.15rem 0}.affiliation-inner{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .8rem}.affiliation-tag{color:var(--muted);text-transform:uppercase;letter-spacing:.07em;font-size:.75rem;font-weight:750;margin-right:.35rem}.affiliation-inner a{font-size:.96rem;font-weight:670}.affiliation-divider{height:.9rem;width:1px;background:var(--rule)}.people li strong a{font-weight:740}@media(max-width:620px){.banner-inner{min-height:8.25rem}.banner-copy{max-width:83%}.banner-art{right:-2rem;width:62%;opacity:.56}.workflow-steps{grid-template-columns:1fr;gap:.55rem}.affiliation-tag{flex-basis:100%}}@media print{.conference-banner,.affiliation-band{display:none}.workflow-steps li{break-inside:avoid}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="mast"><div class="wrap"><a class="brand" href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/">AAAI-27 Tutorial and Lab Forum</a><nav aria-label="On this page"><a href="#overview">Overview</a><a href="#schedule">Schedule</a><a href="#presenters">Presenters</a><a href="#materials">Materials</a></nav></div></div>
+<div class="mast"><div class="wrap"><a class="brand" href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/">Tutorial and Lab Forum</a><nav aria-label="On this page"><a href="#overview">Overview</a><a href="#schedule">Schedule</a><a href="#presenters">Presenters</a><a href="#materials">Materials</a></nav></div></div>
+<div class="conference-banner"><div class="wrap banner-inner">
+<div class="banner-copy"><a href="https://aaai.org/conference/aaai/aaai-27/">AAAI-27</a><span>41st Annual AAAI Conference on Artificial Intelligence</span><small>Montréal, Canada · February 16–23, 2027</small></div>
+<svg class="banner-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 154" aria-hidden="true" focusable="false">
+<path d="M-20 130C51 126 68 87 125 83s78 34 113 31 73-42 149-29V154H-20Z" fill="#25365a"/>
+<path d="M-20 144c98 0 152-38 231-35s101 24 180 18v27H-20Z" fill="#32486d"/>
+<g fill="#4a6288"><path d="M132 129V95h20v34zm24 0V67h25v62zm29 0V87h18v42zm22 0V59h29v70zm33 0V77h23v52zm27 0V45h21v84zm25 0V95h16v34zm20 0V73h23v56zm27 0V96h18v33z"/><path d="M181 67h-25l12-10zm86-22 10-13 11 13zm-60 14 15-10 14 10z"/></g>
+<path d="M123 130h243m-259 12h262M209 64h23M159 73h18M271 52h13M316 80h15" fill="none" stroke="#8fa8cc" stroke-opacity=".55" stroke-width="1"/>
+<circle cx="307" cy="30" r="12" fill="#9fb7dc" opacity=".63"/>
+</svg></div></div>
 <header class="intro"><div class="wrap">
 <p class="kicker">TH13 · Half-day tutorial</p>
 <h1>Testing AI Agents: A Behavior-Driven Approach to Reliable and Trustworthy Agentic Systems</h1>
@@ -41,6 +51,14 @@ footer{border-top:1px solid var(--rule);padding:1.2rem 0 1.65rem;font-size:.88re
 <section id="overview"><h2>Overview</h2>
 <p class="lede">An agent can produce a plausible patch while skipping a required check or failing to recover from a tool error. This tutorial focuses on how to test those behaviors using execution logs and repository changes, rather than relying on the final output alone.</p>
 <p class="lede">Short presentations alternate with guided exercises. Participants will write a behavioral check, inspect a prepared run in KUMA, and adapt the check for regression testing.</p>
+<figure class="workflow" aria-labelledby="workflow-caption">
+  <ol class="workflow-steps">
+    <li><span class="step-label">01 · Requirement</span><strong>Define the check</strong><span>Run the parser tests after changing the parser.</span></li>
+    <li><span class="step-label">02 · Evidence</span><strong>Read the execution log</strong><span>Find the test command and its recorded result.</span></li>
+    <li><span class="step-label">03 · Verdict</span><strong>Decide what the run proves</strong><span>Did the test run, was it skipped, or is the evidence incomplete?</span></li>
+  </ol>
+  <figcaption id="workflow-caption"><strong>Example: testing an agent’s verification step.</strong> A final “tests passed” message is not evidence that the required test ran.</figcaption>
+</figure>
 </section>
 <section id="schedule"><h2>Schedule</h2><p class="note" id="schedule-note">Proposed program. Exact start time and room will follow the conference schedule.</p>
 <table aria-label="Tutorial program" aria-describedby="schedule-note"><thead><tr><th scope="col">Session</th><th scope="col">Duration</th></tr></thead><tbody>
@@ -54,8 +72,10 @@ footer{border-top:1px solid var(--rule);padding:1.2rem 0 1.65rem;font-size:.88re
 <tr><th scope="row">Applying the method to a new task and Q&A</th><td>35 min</td></tr>
 </tbody><tfoot><tr><th scope="row">Total (including break)</th><td>4 hours</td></tr></tfoot></table>
 </section>
-<section id="presenters"><h2>Presenters</h2><ul class="people"><li><strong>Wuyang Dai</strong><span>York University</span></li><li><strong>Yi Wang</strong><span>York University</span></li><li><strong>Song Wang</strong><span>York University</span></li></ul></section>
+<section id="presenters"><h2>Presenters</h2><ul class="people"><li><strong>Wuyang Dai</strong><span>York University</span></li><li><strong>Yi Wang</strong><span>York University</span></li><li><strong><a href="https://www.eecs.yorku.ca/~wangsong/">Song Wang</a></strong><span>Associate Professor, York University</span></li></ul></section>
 <section id="materials"><h2>Materials and preparation</h2><p class="lede">Basic familiarity with Python and the command line is helpful. No model account or API key is needed to follow the recorded exercises.</p>
 <ul class="resources"><li><a href="https://github.com/DefuzeX-AI/Kuma-Tutorial">KUMA tutorial repository</a></li><li><a href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/list/#th13">Official AAAI-27 tutorial listing</a></li><li>Slides and exercise handout: to be posted.</li></ul></section>
-</main><footer><div class="wrap">Testing AI Agents · AAAI-27 tutorial TH13</div></footer>
+</main>
+<aside class="affiliation-band" aria-label="Presenter affiliation"><div class="wrap affiliation-inner"><span class="affiliation-tag">Presenter affiliation</span><a href="https://lassonde.yorku.ca/">Lassonde School of Engineering</a><span class="affiliation-divider" aria-hidden="true"></span><a href="https://www.yorku.ca/">York University</a></div></aside>
+<footer><div class="wrap">Testing AI Agents · AAAI-27 tutorial TH13</div></footer>
 </body></html>
