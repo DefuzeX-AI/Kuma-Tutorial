@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing AI Agents | AAAI-27 Tutorial TH13</title>
+<meta name="description" content="Schedule, presenters, and resources for Testing AI Agents, AAAI-27 tutorial TH13, February 16, 2027, in Montréal.">
+<meta name="theme-color" content="#f7f9fc">
+<style>
+:root{color-scheme:light;--ink:#17243a;--muted:#4d5d71;--blue:#184c8a;--rule:#dbe3ed;--paper:#fff;--wash:#f2f6fb}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--blue);text-underline-offset:.21em}a:hover{color:#102f56}a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.wrap{width:min(880px,calc(100% - 2.75rem));margin-inline:auto}.skip{position:absolute;left:1rem;top:-5rem;padding:.5rem 1rem;background:white}.skip:focus{top:0}
+.mast{border-bottom:1px solid var(--rule)}.mast .wrap{display:flex;justify-content:space-between;gap:.7rem 1.5rem;align-items:center;flex-wrap:wrap;padding-block:.95rem}
+.mast a{text-decoration:none}.brand{font-weight:720}.mast nav{display:flex;flex-wrap:wrap;gap:.35rem 1.2rem;font-size:.93rem}.mast a:hover{text-decoration:underline}
+header.intro{padding-block:clamp(2.75rem,7vw,4.75rem) 2.4rem;border-bottom:1px solid var(--rule);background:var(--wash)}
+.kicker{text-transform:uppercase;color:var(--blue);font-size:.83rem;font-weight:750;letter-spacing:.12em;margin:0 0 .85rem}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:600}h1{font-size:clamp(2rem,4.9vw,3.62rem);line-height:1.11;letter-spacing:-.025em;max-width:830px;margin:0}
+.byline{margin:1.15rem 0 0;font-weight:650}.affiliation{color:var(--muted);margin:.05rem 0 0}
+dl{display:grid;grid-template-columns:1.25fr 1fr 1.1fr;gap:.85rem 1.5rem;border-top:1px solid var(--rule);padding-top:1.1rem;margin:1.45rem 0 0}dt{font-weight:730;font-size:.84rem;color:var(--muted)}dd{margin:0}
+section{padding-block:2rem;border-bottom:1px solid var(--rule);scroll-margin-top:1rem}section:last-child{border-bottom:0}h2{font-size:clamp(1.65rem,3.8vw,2.22rem);line-height:1.2;margin:0 0 .65rem}p{margin:.5rem 0 .8rem}.lede{max-width:74ch}.note{color:var(--muted)}
+table{border-collapse:collapse;width:100%;margin-top:1.1rem;text-align:left}th,td{padding:.68rem .78rem;border-bottom:1px solid var(--rule);vertical-align:top}thead{background:var(--wash)}thead th:last-child,td:last-child{text-align:right;white-space:nowrap;width:7rem;font-variant-numeric:tabular-nums}tbody th{font-weight:540}tr.break{background:#f8fafc;color:var(--muted)}tfoot th,tfoot td{font-weight:700}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem 1.4rem;margin:.95rem 0 0;padding:0;list-style:none}.people li{border-top:1px solid var(--rule);padding-top:.65rem}.people span{display:block;color:var(--muted);font-size:.93rem}
+.resources{padding-left:1.22rem}.resources li{margin-block:.4rem}
+footer{border-top:1px solid var(--rule);padding:1.2rem 0 1.65rem;font-size:.88rem;color:var(--muted);background:var(--wash)}
+@media(max-width:620px){.wrap{width:calc(100% - 2rem)}dl{grid-template-columns:1fr 1fr}.people{grid-template-columns:1fr}th,td{padding:.56rem .45rem}thead th:last-child,td:last-child{width:5rem}section{padding-block:1.55rem}}
+@media print{.mast,footer,.skip{display:none}.wrap{width:100%}header.intro{background:#fff;padding:0 0 1rem}section{padding-block:1rem}h1{font-size:25pt}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mast"><div class="wrap"><a class="brand" href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/">AAAI-27 Tutorial and Lab Forum</a><nav aria-label="On this page"><a href="#overview">Overview</a><a href="#schedule">Schedule</a><a href="#presenters">Presenters</a><a href="#materials">Materials</a></nav></div></div>
+<header class="intro"><div class="wrap">
+<p class="kicker">TH13 · Half-day tutorial</p>
+<h1>Testing AI Agents: A Behavior-Driven Approach to Reliable and Trustworthy Agentic Systems</h1>
+<p class="byline">Wuyang Dai, Yi Wang, and Song Wang</p>
+<p class="affiliation">York University</p>
+<dl><div><dt>Date</dt><dd><time datetime="2027-02-16">Tuesday, February 16, 2027</time></dd></div><div><dt>Time</dt><dd>Afternoon (exact time TBD)</dd></div><div><dt>Location</dt><dd>Montréal, Canada (room TBD)</dd></div></dl>
+</div></header>
+<main class="wrap" id="main">
+<section id="overview"><h2>Overview</h2>
+<p class="lede">An agent can produce a plausible patch while skipping a required check or failing to recover from a tool error. This tutorial focuses on how to test those behaviors using execution logs and repository changes, rather than relying on the final output alone.</p>
+<p class="lede">Short presentations alternate with guided exercises. Participants will write a behavioral check, inspect a prepared run in KUMA, and adapt the check for regression testing.</p>
+</section>
+<section id="schedule"><h2>Schedule</h2><p class="note" id="schedule-note">Proposed program. Exact start time and room will follow the conference schedule.</p>
+<table aria-label="Tutorial program" aria-describedby="schedule-note"><thead><tr><th scope="col">Session</th><th scope="col">Duration</th></tr></thead><tbody>
+<tr><th scope="row">From model evaluation to agent behavior testing</th><td>20 min</td></tr>
+<tr><th scope="row">Common agent failures and a short execution-log exercise</th><td>30 min</td></tr>
+<tr><th scope="row">Turning requirements into test cases</th><td>40 min</td></tr>
+<tr class="break"><th scope="row">Break</th><td>30 min</td></tr>
+<tr><th scope="row">Hands-on demonstration with KUMA</th><td>25 min</td></tr>
+<tr><th scope="row">Stress testing and recovery</th><td>30 min</td></tr>
+<tr><th scope="row">Runtime verification and regression testing</th><td>30 min</td></tr>
+<tr><th scope="row">Applying the method to a new task and Q&A</th><td>35 min</td></tr>
+</tbody><tfoot><tr><th scope="row">Total (including break)</th><td>4 hours</td></tr></tfoot></table>
+</section>
+<section id="presenters"><h2>Presenters</h2><ul class="people"><li><strong>Wuyang Dai</strong><span>York University</span></li><li><strong>Yi Wang</strong><span>York University</span></li><li><strong>Song Wang</strong><span>York University</span></li></ul></section>
+<section id="materials"><h2>Materials and preparation</h2><p class="lede">Basic familiarity with Python and the command line is helpful. No model account or API key is needed to follow the recorded exercises.</p>
+<ul class="resources"><li><a href="https://github.com/DefuzeX-AI/Kuma-Tutorial">KUMA tutorial repository</a></li><li><a href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/list/#th13">Official AAAI-27 tutorial listing</a></li><li>Slides and exercise handout: to be posted.</li></ul></section>
+</main><footer><div class="wrap">Testing AI Agents · AAAI-27 tutorial TH13</div></footer>
+</body></html>
